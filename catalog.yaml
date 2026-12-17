@@ -1,4 +1,12 @@
 packages:
+  - name: robonix.primitive.beingbeyond.d1_edu.arm
+    repo: https://github.com/syswonder/primitive-beingbeyond-d1_edu-arm-rbnx
+  - name: robonix.primitive.beingbeyond.d1_edu.hand
+    repo: https://github.com/syswonder/primitive-beingbeyond-d1_edu-hand-rbnx
+  - name: robonix.primitive.beingbeyond.d1_edu.camera
+    repo: https://github.com/syswonder/primitive-beingbeyond-d1_edu-camera-rbnx
+  - name: robonix.skill.beingbeyond.d1_edu.cube_grasp-rbnx
+    repo: https://github.com/syswonder/skill-cube_grasp-rbnx
   - name: robonix.primitive.dobot.nova5.arm
     repo: https://github.com/mikequ95/primitive-dobot-nova5-arm-rbnx
   - name: robonix.primitive.dobot.nova5.camera
@@ -73,6 +81,14 @@ packages:
     repo: https://github.com/syswonder/primitive-wheeltec-lslidar_n10p-lidar-rbnx
   - name: robonix.service.object_detect
     repo: https://github.com/syswonder/service-object-detect-rbnx
+  - name: robonix.service.object_detect_for_arm
+    repo: https://github.com/syswonder/service-object-detect-for-arm-rbnx
+  - name: robonix.service.grasp_planning
+    repo: https://github.com/syswonder/service-grasp-planning-rbnx
+  - name: robonix.service.arm_manipulation
+    repo: https://github.com/syswonder/service-arm-manipulation-rbnx
+  - name: robonix.skill.pick
+    repo: https://github.com/syswonder/skill-pick-rbnx
   - name: robonix.service.grasp_pose
     repo: https://github.com/syswonder/service-grasp-pose-rbnx
   - name: robonix.service.piper_moveit
@@ -183,11 +199,17 @@ packages:
     repo: https://github.com/syswonder/skill-write_text-rbnx
   - name: robonix.skill.draw
     repo: https://github.com/syswonder/skill-draw-rbnx
+  - name: robonix.primitive.inspire.inspire_hand
+    repo: https://github.com/syswonder/primitive-inspire-rh56-hand-rbnx
 robots:
+  - name: robonix.robot.beingbeyond.d1_edu
+    repo: https://github.com/syswonder/robot-beingbeyond-d1_edu
   - name: robonix.robot.dobot.nova2
     repo: https://github.com/syswonder/robot-dobot-nova2
   - name: robonix.robot.dobot.nova5
     repo: https://github.com/syswonder/robot-dobot-nova5
+  - name: robonix.robot.dobot.nova2_dual_chem
+    repo: https://github.com/yanggoumao2/robot-dobot-nova2_dual_chem
   - name: robonix.robot.agilex.piper_rk3588
     repo: https://github.com/syswonder/robot-agilex-piper-rk3588
   - name: robonix.robot.mirrorme.bpx
@@ -212,6 +234,8 @@ robots:
     repo: https://github.com/syswonder/robot-wowrobo-roboarm
   - name: robonix.robot.syswonder.minecraft_bot
     repo: https://github.com/syswonder/robot-syswonder-minecraft_bot
+  - name: robonix.robot.syswonder.gta_bot
+    repo: https://github.com/syswonder/robot-syswonder-GTA-bot
   - name: robonix.robot.pal_robotics.tiago_webots
     repo: https://github.com/syswonder/robot-pal_robotics-tiago_webots
   - name: robonix.robot.pal_robotics.tiago_webots_chronos
@@ -248,3 +272,5 @@ robots:
     repo: https://github.com/syswonder/robot-aubo-i10h_b0
   - name: robonix.robot.hdu.cartesian
     repo: https://github.com/syswonder/robot-hdu-cartesian
+  - name: robonix.robot.inspire.rh56
+    repo: https://github.com/syswonder/robot-inspire-rh56
